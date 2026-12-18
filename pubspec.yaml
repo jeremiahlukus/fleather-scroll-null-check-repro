@@ -89,3 +89,11 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+
+# The fix from https://github.com/fleather-editor/fleather/pull/596
+dependency_overrides:
+  fleather:
+    git:
+      url: https://github.com/jeremiahlukus/fleather.git
+      ref: fix/selection-overlay-scroll-before-rebuild
+      path: packages/fleather

@@ -84,10 +84,11 @@ packages:
   fleather:
     dependency: "direct main"
     description:
-      name: fleather
-      sha256: "0226c9d4bc0d57a0abc60a7b6a2ab007efed6f5d4b19d8735c44d2d53b031cff"
-      url: "https://pub.dev"
-    source: hosted
+      path: "packages/fleather"
+      ref: "fix/selection-overlay-scroll-before-rebuild"
+      resolved-ref: eaf92c8ff67be31ff5730c39b9e813e7206332bf
+      url: "https://github.com/jeremiahlukus/fleather.git"
+    source: git
     version: "1.28.0"
   flutter:
     dependency: "direct main"
